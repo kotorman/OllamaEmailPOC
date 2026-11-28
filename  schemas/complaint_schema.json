@@ -1,0 +1,173 @@
+{
+  "$schema": "http://json-schema.org",
+  "title": "AutopalyaPotdijPanasz",
+  "description": "Autópálya-matrica pótdíj fellebbezési panaszlevelekből kinyert strukturált adatok",
+  "type": "object",
+  "required": [
+    "ugyfel_adatok",
+    "jarmu_adatok",
+    "potdij_adatok",
+    "matrica_adatok",
+    "panasz_metaadatok"
+  ],
+  "properties": {
+    "ugyfel_adatok": {
+      "type": "object",
+      "description": "A panaszos magánszemély vagy cég azonosító és kapcsolattartási adatai",
+      "required": ["nev", "ugyfel_tipus"],
+      "properties": {
+        "ugyfel_tipus": {
+          "type": "string",
+          "enum": ["maganszemely", "ceg"],
+          "description": "A panaszt benyújtó fél jogi státusza"
+        },
+        "nev": {
+          "type": "string",
+          "description": "A magánszemély neve vagy a cég kapcsolattartójának neve"
+        },
+        "cegnev": {
+          "type": ["string", "null"],
+          "description": "A cég hivatalos neve (magánszemély esetén null)"
+        },
+        "adoszam": {
+          "type": ["string", "null"],
+          "description": "Céges ügyfél adószáma"
+        },
+        "szuletesi_hely": {
+          "type": ["string", "null"]
+        },
+        "szuletesi_ido": {
+          "type": ["string", "null"],
+          "format": "date",
+          "description": "ÉÉÉÉ-HH-NN formátumban"
+        },
+        "cim": {
+          "type": ["string", "null"],
+          "description": "Lakcím vagy székhely"
+        },
+        "email": {
+          "type": ["string", "null"],
+          "format": "email"
+        },
+        "telefonszam": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "jarmu_adatok": {
+      "type": "object",
+      "description": "Az érintett gépjárműre vonatkozó adatok",
+      "required": ["helyes_rendszam"],
+      "properties": {
+        "helyes_rendszam": {
+          "type": "string",
+          "description": "A jármű valós forgalmi rendszáma (kötőjel nélkül vagy egységesítve)"
+        },
+        "elirt_rendszam": {
+          "type": ["string", "null"],
+          "description": "A matricán szereplő téves rendszám, ha elírás történt"
+        },
+        "dijkategoria": {
+          "type": ["string", "null"],
+          "enum": ["D1", "D1M", "D2", "B2", "U", null],
+          "description": "A jármű díjkategóriája"
+        },
+        "jarmu_jellege": {
+          "type": ["string", "null"],
+          "description": "Pl. személygépkocsi, kisteherautó"
+        }
+      }
+    },
+    "potdij_adatok": {
+      "type": "object",
+      "description": "A kiszabott büntetés és a kifogásolt úthasználat adatai",
+      "required": ["ugyiratszam"],
+      "properties": {
+        "ugyiratszam": {
+          "type": "string",
+          "description": "Felszólítás iktatószáma vagy hivatkozási száma"
+        },
+        "potdij_osszege_huf": {
+          "type": ["number", "null"],
+          "description": "A kiszabott pótdíj összege forintban"
+        },
+        "felszolitas_datuma": {
+          "type": ["string", "null"],
+          "format": "date",
+          "description": "A felszólítás kelte vagy kézhezvétele (ÉÉÉÉ-HH-NN)"
+        },
+        "uthaznalat_idopontja": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "A kifogásolt úthasználat időpontja ISO 8601 formátumban"
+        },
+        "uthaznalat_helyszine": {
+          "type": ["string", "null"],
+          "description": "Autópálya száma, kilométerszelvény vagy település"
+        }
+      }
+    },
+    "matrica_adatok": {
+      "type": "object",
+      "description": "A megvásárolt e-matrica igazolásának részletei",
+      "properties": {
+        "matrica_tipusa": {
+          "type": ["string", "null"],
+          "description": "Pl. 10 napos országos, éves országos, éves vármegyei (Pest)"
+        },
+        "vasarlas_idopontja": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "A vásárlás dátuma és órája ISO 8601 formátumban"
+        },
+        "vasarlas_helye_modja": {
+          "type": ["string", "null"],
+          "description": "Pl. benzinkút, online (SimplePay)"
+        },
+        "azonosito_szam": {
+          "type": ["string", "null"],
+          "description": "E-matrica azonosító, nyugtaszám vagy tranzakciós azonosító"
+        }
+      }
+    },
+    "panasz_metaadatok": {
+      "type": "object",
+      "description": "A panasz jellege és a levél feldolgozását segítő adatok",
+      "required": ["panasz_oka", "ugyfel_kerese"],
+      "properties": {
+        "panasz_oka": {
+          "type": "string",
+          "enum": [
+            "elirt_rendszam",
+            "ervenyes_matrica_rendszerhiba",
+            "kamera_felismeresi_hiba",
+            "kategoria_tevesztes",
+            "egyeb"
+          ],
+          "description": "A panasz kategorizált oka"
+        },
+        "ugyfel_kerese": {
+          "type": "string",
+          "description": "Mit kér az ügyfél (pl. pótdíj törlése, rendszám átírása)"
+        },
+        "csatolmanyok": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "A levélben említett mellékletek listája"
+        },
+        "level_kelte": {
+          "type": ["string", "null"],
+          "format": "date",
+          "description": "A panaszlevél megírásának dátuma (ÉÉÉÉ-HH-NN)"
+        },
+        "hangnem": {
+          "type": "string",
+          "enum": ["hivatalos", "ingerult", "semleges"],
+          "description": "A levél érzelmi töltete a priorizáláshoz"
+        }
+      }
+    }
+  }
+}

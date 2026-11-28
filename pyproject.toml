@@ -1,17 +1,12 @@
 [project]
 name = "ollamaemailpoc"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
-authors = [
-    { name = "Kotormán Gábor", email = "Kotorman.Gabor@nemzetiutdij.hu" }
+description = "Ollama Email POC"
+requires-python = ">=3.12"
+dependencies = [
+    "ollama",
+    "pydantic",
 ]
-requires-python = ">=3.15"
-dependencies = []
 
-[project.scripts]
-ollamaemailpoc = "ollamaemailpoc:main"
-
-[build-system]
-requires = ["uv_build>=0.13.7,<0.14.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false
