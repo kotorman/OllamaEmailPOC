@@ -1,12 +1,20 @@
 [project]
-name = "ollamaemailpoc"
+name = "email-poc"
 version = "0.1.0"
-description = "Ollama Email POC"
+description = "Ollama Email POC - panaszlevelekből iktatható JSON generálása lokális LLM-mel"
+readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "ollama",
     "pydantic",
 ]
 
+[project.scripts]
+email-poc = "email_poc.main:main"
+
+[build-system]
+requires = ["uv_build>=0.9.0,<0.14.0"]
+build-backend = "uv_build"
+
 [tool.uv]
-package = false
+package = true

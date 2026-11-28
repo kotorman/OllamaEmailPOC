@@ -1,5 +1,5 @@
 {
-  "$schema": "http://json-schema.org",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "AutopalyaPotdijPanasz",
   "description": "Autópálya-matrica pótdíj fellebbezési panaszlevelekből kinyert strukturált adatok",
   "type": "object",
@@ -96,12 +96,12 @@
           "format": "date",
           "description": "A felszólítás kelte vagy kézhezvétele (ÉÉÉÉ-HH-NN)"
         },
-        "uthaznalat_idopontja": {
+        "uthasznalat_idopontja": {
           "type": ["string", "null"],
           "format": "date-time",
           "description": "A kifogásolt úthasználat időpontja ISO 8601 formátumban"
         },
-        "uthaznalat_helyszine": {
+        "uthasznalat_helyszine": {
           "type": ["string", "null"],
           "description": "Autópálya száma, kilométerszelvény vagy település"
         }
@@ -133,7 +133,7 @@
     "panasz_metaadatok": {
       "type": "object",
       "description": "A panasz jellege és a levél feldolgozását segítő adatok",
-      "required": ["panasz_oka", "ugyfel_kerese"],
+      "required": ["panasz_oka", "ugyfel_kerese", "csatolmanyok", "hangnem"],
       "properties": {
         "panasz_oka": {
           "type": "string",
@@ -155,7 +155,7 @@
           "items": {
             "type": "string"
           },
-          "description": "A levélben említett mellékletek listája"
+          "description": "A levélben említett mellékletek listája (üres lista, ha nincs melléklet)"
         },
         "level_kelte": {
           "type": ["string", "null"],

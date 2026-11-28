@@ -1,0 +1,42 @@
+{
+  "ugyfel_adatok": {
+    "ugyfel_tipus": "maganszemely",
+    "nev": "Kovács Gábor",
+    "cegnev": null,
+    "adoszam": null,
+    "szuletesi_hely": "Debrecen",
+    "szuletesi_ido": "1982-05-14",
+    "cim": "4024 Debrecen, Piac utca 42. II/4.",
+    "email": "gabor.kovacs82@pelda.hu",
+    "telefonszam": "+36 30 555 1234"
+  },
+  "jarmu_adatok": {
+    "helyes_rendszam": "ABC-123",
+    "elirt_rendszam": "ABC-128",
+    "dijkategoria": "D1",
+    "jarmu_jellege": "személygépjármű"
+  },
+  "potdij_adatok": {
+    "ugyiratszam": "2026/884129-PD",
+    "potdij_osszege_huf": null,
+    "felszolitas_datuma": "2026-10-18",
+    "uthasznalat_idopontja": "2026-10-03T14:22:00",
+    "uthasznalat_helyszine": "M3-as autópálya 114-es kilométerszelvényénél"
+  },
+  "matrica_adatok": {
+    "matrica_tipusa": "10 napos országos",
+    "vasarlas_idopontja": "2026-10-03T12:05:00",
+    "vasarlas_helye_modja": "benzinkút",
+    "azonosito_szam": "9981234412"
+  },
+  "panasz_metaadatok": {
+    "panasz_oka": "elirt_rendszam",
+    "ugyfel_kerese": "pótdíj törlése, rendszám átírása",
+    "csatolmanyok": [
+      "vásárlást igazoló nyugta másolat",
+      "gépjármű forgalmi engedélyének másolata"
+    ],
+    "level_kelte": "2026-10-21",
+    "hangnem": "hivatalos"
+  }
+}

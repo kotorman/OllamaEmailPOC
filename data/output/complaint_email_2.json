@@ -1,0 +1,42 @@
+{
+  "ugyfel_adatok": {
+    "ugyfel_tipus": "maganszemely",
+    "nev": "Nagy Eszter",
+    "cegnev": null,
+    "adoszam": null,
+    "szuletesi_hely": null,
+    "szuletesi_ido": null,
+    "cim": "9021 Győr, Baross Gábor út 15.",
+    "email": "eszter.nagy.design@pelda.hu",
+    "telefonszam": "+36 20 987 6543"
+  },
+  "jarmu_adatok": {
+    "helyes_rendszam": "KLM-904",
+    "elirt_rendszam": null,
+    "dijkategoria": "D1",
+    "jarmu_jellege": null
+  },
+  "potdij_adatok": {
+    "ugyiratszam": "PD-994021",
+    "potdij_osszege_huf": 26640.0,
+    "felszolitas_datuma": "2026-11-02",
+    "uthasznalat_idopontja": "2026-11-02T08:45:00Z",
+    "uthasznalat_helyszine": "M1-es autópálya, Bicske térsége"
+  },
+  "matrica_adatok": {
+    "matrica_tipusa": "éves országos",
+    "vasarlas_idopontja": "2026-01-14T19:12:00Z",
+    "vasarlas_helye_modja": "online (SimplePay)",
+    "azonosito_szam": "HU-2026-884736251"
+  },
+  "panasz_metaadatok": {
+    "panasz_oka": "ervenyes_matrica_rendszerhiba",
+    "ugyfel_kerese": "pótdíj törlése",
+    "csatolmanyok": [
+      "banki terhelésről szóló igazolás",
+      "PDF a vásárláskor kapott dokumentum"
+    ],
+    "level_kelte": "2026-11-02",
+    "hangnem": "ingerult"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "ugyfel_adatok": {
+    "ugyfel_tipus": "ceg",
+    "nev": "Kiss Tamás",
+    "cegnev": "LogiTrans Kft.",
+    "adoszam": "12345678-2-41",
+    "szuletesi_hely": null,
+    "szuletesi_ido": null,
+    "cim": "1134 Budapest, Váci út 110.",
+    "email": "flotta@logitrans-pelda.hu",
+    "telefonszam": "+36 70 111 2233"
+  },
+  "jarmu_adatok": {
+    "helyes_rendszam": "AA-BC-456",
+    "elirt_rendszam": null,
+    "dijkategoria": "D2",
+    "jarmu_jellege": "kisteherautó"
+  },
+  "potdij_adatok": {
+    "ugyiratszam": "2026/112098-PD",
+    "potdij_osszege_huf": null,
+    "felszolitas_datuma": "2026-11-10",
+    "uthasznalat_idopontja": "2026-10-25T16:10:00Z",
+    "uthasznalat_helyszine": "M0 autóút, 42-es km szelvény"
+  },
+  "matrica_adatok": {
+    "matrica_tipusa": "éves vármegyei (Pest)",
+    "vasarlas_idopontja": "2026-02-02T00:00:00Z",
+    "vasarlas_helye_modja": "online (SimplePay)",
+    "azonosito_szam": "TRX-77482910"
+  },
+  "panasz_metaadatok": {
+    "panasz_oka": "kamera_felismeresi_hiba",
+    "ugyfel_kerese": "pótdíjkövetelés törlése, írásos visszaigazolás",
+    "csatolmanyok": [
+      "e-matrica igazolás",
+      "forgalmi engedély"
+    ],
+    "level_kelte": "2026-11-12",
+    "hangnem": "hivatalos"
+  }
+}
